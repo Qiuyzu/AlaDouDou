@@ -1,0 +1,57 @@
+{
+  "image_experiment": [
+    {
+      "file": "public/guides.png",
+      "png_bytes": 2472474,
+      "lossless_bytes": 1839040,
+      "q82_bytes": 188088
+    },
+    {
+      "file": "public/land.png",
+      "png_bytes": 2776446,
+      "lossless_bytes": 2083428,
+      "q82_bytes": 544622
+    },
+    {
+      "file": "public/town.png",
+      "png_bytes": 2734992,
+      "lossless_bytes": 1681670,
+      "q82_bytes": 446644
+    }
+  ],
+  "map_layers": {
+    "rings": {
+      "rows": 16,
+      "json_bytes": 71614
+    },
+    "water": {
+      "rows": 126,
+      "json_bytes": 117219
+    },
+    "street": {
+      "rows": 43049,
+      "json_bytes": 2159387
+    },
+    "major": {
+      "rows": 23274,
+      "json_bytes": 1122140
+    },
+    "building": {
+      "rows": 10528,
+      "json_bytes": 1600586
+    },
+    "river": {
+      "rows": 53,
+      "json_bytes": 17805
+    },
+    "park": {
+      "rows": 190,
+      "json_bytes": 60147
+    },
+    "labels": {
+      "rows": 2883,
+      "json_bytes": 119522
+    }
+  },
+  "note": "WebP derivatives are experiments only, not used by the app; q82 needs visual review. No load time is inferred."
+}

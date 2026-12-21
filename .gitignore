@@ -1,0 +1,19 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+.vite/
+
+# Local audit caches and compression experiments
+.audit-npm-cache/
+.audit-assets/
+
+# Local secrets (publishable examples may be tracked explicitly)
+.env
+.env.*
+!.env.example
+
+# OS, logs and Python caches
+.DS_Store
+*.log
+__pycache__/
+.venv/

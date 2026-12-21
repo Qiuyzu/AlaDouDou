@@ -1,0 +1,398 @@
+[
+ {
+  "id": 0,
+  "en": "The Bund",
+  "zh": "外滩",
+  "area": "Huangpu",
+  "tip": "Walk the riverfront and look east for the pink spheres of the Oriental Pearl Tower.",
+  "loc": [
+   31.23518,
+   121.48809
+  ],
+  "icon": 0
+ },
+ {
+  "id": 1,
+  "en": "Yu Garden",
+  "zh": "豫园",
+  "area": "Huangpu",
+  "tip": "Pause by the ponds and look for tiny carvings along the rooflines.",
+  "loc": [
+   31.22722,
+   121.48755
+  ],
+  "icon": 2
+ },
+ {
+  "id": 2,
+  "en": "People’s Square",
+  "zh": "人民广场",
+  "area": "Huangpu",
+  "tip": "Take a quiet break among the trees before heading east towards the river.",
+  "loc": [
+   31.23076,
+   121.47249
+  ],
+  "icon": 10
+ },
+ {
+  "id": 3,
+  "en": "Oriental Pearl Tower",
+  "zh": "东方明珠广播电视塔",
+  "area": "Pudong",
+  "tip": "Look up from the base, then step back along the waterfront for a wider shot.",
+  "loc": [
+   31.2417,
+   121.4953
+  ],
+  "icon": 1
+ },
+ {
+  "id": 4,
+  "en": "Shanghai Tower",
+  "zh": "上海中心大厦",
+  "area": "Pudong",
+  "tip": "Follow the twist of the glass facade from street level.",
+  "loc": [
+   31.23544,
+   121.5018
+  ],
+  "icon": 4
+ },
+ {
+  "id": 5,
+  "en": "Nanjing Road",
+  "zh": "南京路步行街",
+  "area": "Huangpu",
+  "tip": "Browse the shopfronts along the pedestrian street on your way to the Bund.",
+  "loc": [
+   31.23754,
+   121.47445
+  ],
+  "icon": 6
+ },
+ {
+  "id": 6,
+  "en": "Yuyuan Bazaar",
+  "zh": "豫园商城",
+  "area": "Huangpu",
+  "tip": "Food stop · Look for 小笼包 (soup dumplings). Ask for 一笼小笼包, one basket of dumplings.",
+  "loc": [
+   31.22647,
+   121.48511
+  ],
+  "icon": 11
+ },
+ {
+  "id": 7,
+  "en": "Yunnan South Road",
+  "zh": "云南南路美食街",
+  "area": "Huangpu",
+  "tip": "Food stop · Try looking for 生煎包 (pan-fried buns). Show the Chinese name when ordering.",
+  "loc": [
+   31.22871,
+   121.47697
+  ],
+  "icon": 11
+ },
+ {
+  "id": 8,
+  "en": "Shanghai Disneyland",
+  "zh": "上海迪士尼乐园",
+  "area": "Pudong",
+  "tip": "Plan a dedicated theme park day.",
+  "loc": [
+   31.15051,
+   121.6575
+  ],
+  "icon": 7
+ },
+ {
+  "id": 9,
+  "en": "Astronomy Museum",
+  "zh": "上海天文馆",
+  "area": "Pudong",
+  "tip": "Leave time to explore the exhibits near Dishui Lake.",
+  "loc": [
+   30.91425,
+   121.92373
+  ],
+  "icon": 10
+ },
+ {
+  "id": 10,
+  "en": "Zhujiajiao",
+  "zh": "朱家角古镇",
+  "area": "Qingpu",
+  "tip": "Follow the canals and stone bridges on foot.",
+  "loc": [
+   31.111,
+   121.0475
+  ],
+  "icon": 3
+ },
+ {
+  "id": 11,
+  "en": "Jing’an Temple",
+  "zh": "静安寺",
+  "area": "Jing’an",
+  "tip": "Look for the golden roof beside the busy shopping streets.",
+  "loc": [
+   31.22571,
+   121.44007
+  ],
+  "icon": 2
+ },
+ {
+  "id": 12,
+  "en": "Tianzifang",
+  "zh": "田子坊",
+  "area": "Huangpu",
+  "tip": "Explore the narrow lanes around Taikang Road.",
+  "loc": [
+   31.21082,
+   121.46486
+  ],
+  "icon": 6
+ },
+ {
+  "id": 13,
+  "en": "Xujiahui Park",
+  "zh": "徐家汇公园",
+  "area": "Xuhui",
+  "tip": "Take a green break between shopping stops.",
+  "loc": [
+   31.19894,
+   121.43927
+  ],
+  "icon": 5
+ },
+ {
+  "id": 14,
+  "en": "Longhua Temple",
+  "zh": "龙华寺",
+  "area": "Xuhui",
+  "tip": "Look out for the pagoda on the approach.",
+  "loc": [
+   31.17715,
+   121.44638
+  ],
+  "icon": 2
+ },
+ {
+  "id": 15,
+  "en": "Shanghai Zoo",
+  "zh": "上海动物园",
+  "area": "Changning",
+  "tip": "Allow time for a long outdoor walk.",
+  "loc": [
+   31.19941,
+   121.35752
+  ],
+  "icon": 5
+ },
+ {
+  "id": 16,
+  "en": "Changfeng Park",
+  "zh": "长风公园",
+  "area": "Putuo",
+  "tip": "Follow the water through the park.",
+  "loc": [
+   31.22932,
+   121.39328
+  ],
+  "icon": 5
+ },
+ {
+  "id": 17,
+  "en": "North Sichuan Road Park",
+  "zh": "四川北路公园",
+  "area": "Hongkou",
+  "tip": "Take a quiet break off the shopping street.",
+  "loc": [
+   31.25731,
+   121.48135
+  ],
+  "icon": 5
+ },
+ {
+  "id": 18,
+  "en": "Gongqing Forest Park",
+  "zh": "共青森林公园",
+  "area": "Yangpu",
+  "tip": "Explore tree-lined paths near the river.",
+  "loc": [
+   31.32512,
+   121.55145
+  ],
+  "icon": 5
+ },
+ {
+  "id": 19,
+  "en": "Qibao Old Town",
+  "zh": "七宝古镇",
+  "area": "Minhang",
+  "tip": "Look for street snacks around the old bridge.",
+  "loc": [
+   31.15567,
+   121.35334
+  ],
+  "icon": 3
+ },
+ {
+  "id": 20,
+  "en": "Gucun Park",
+  "zh": "顾村公园",
+  "area": "Baoshan",
+  "tip": "Bring a picnic for a long afternoon.",
+  "loc": [
+   31.34774,
+   121.38494
+  ],
+  "icon": 5
+ },
+ {
+  "id": 21,
+  "en": "Guyi Garden",
+  "zh": "古猗园",
+  "area": "Jiading",
+  "tip": "Explore traditional pavilions and ponds.",
+  "loc": [
+   31.29395,
+   121.31261
+  ],
+  "icon": 2
+ },
+ {
+  "id": 22,
+  "en": "Auto Museum",
+  "zh": "上海汽车博物馆",
+  "area": "Jiading",
+  "tip": "A stop for vintage car fans in Anting.",
+  "loc": [
+   31.28072,
+   121.16623
+  ],
+  "icon": 10
+ },
+ {
+  "id": 23,
+  "en": "Fengjing Old Town",
+  "zh": "枫泾古镇",
+  "area": "Jinshan",
+  "tip": "Explore a canal town west of the centre.",
+  "loc": [
+   30.89263,
+   121.01454
+  ],
+  "icon": 3
+ },
+ {
+  "id": 24,
+  "en": "Jinshanzui Village",
+  "zh": "金山嘴渔村",
+  "area": "Jinshan",
+  "tip": "Explore the old fishing village near the coast.",
+  "loc": [
+   30.73487,
+   121.37148
+  ],
+  "icon": 8
+ },
+ {
+  "id": 25,
+  "en": "Fangta Park",
+  "zh": "方塔园",
+  "area": "Songjiang",
+  "tip": "Find the square pagoda among the trees.",
+  "loc": [
+   31.00505,
+   121.2402
+  ],
+  "icon": 2
+ },
+ {
+  "id": 26,
+  "en": "Happy Valley",
+  "zh": "上海欢乐谷",
+  "area": "Songjiang",
+  "tip": "Plan a theme park day near Sheshan.",
+  "loc": [
+   31.09512,
+   121.21034
+  ],
+  "icon": 7
+ },
+ {
+  "id": 27,
+  "en": "Kite Field",
+  "zh": "中国海湾风筝放飞场",
+  "area": "Fengxian",
+  "tip": "A coastal stop for a breezy day.",
+  "loc": [
+   30.82049,
+   121.51747
+  ],
+  "icon": 5
+ },
+ {
+  "id": 28,
+  "en": "Mingzhu Lake",
+  "zh": "明珠湖湿地公园",
+  "area": "Chongming",
+  "tip": "Spend a quiet afternoon by the water.",
+  "loc": [
+   31.72748,
+   121.25348
+  ],
+  "icon": 9
+ },
+ {
+  "id": 29,
+  "en": "Chongming Museum",
+  "zh": "崇明区博物馆",
+  "area": "Chongming",
+  "tip": "Start an island history walk here.",
+  "loc": [
+   31.62093,
+   121.39786
+  ],
+  "icon": 10
+ },
+ {
+  "id": 30,
+  "en": "Natural History Museum",
+  "zh": "上海自然博物馆",
+  "area": "Jing’an",
+  "tip": "Explore fossils and natural history on a rainy day.",
+  "loc": [
+   31.2368,
+   121.4579
+  ],
+  "icon": 10
+ },
+ {
+  "id": 31,
+  "en": "China Art Museum",
+  "zh": "中华艺术宫",
+  "area": "Pudong",
+  "tip": "Look for the red pavilion across the river.",
+  "loc": [
+   31.18722,
+   121.49051
+  ],
+  "icon": 10
+ },
+ {
+  "id": 32,
+  "en": "Wild Animal Park",
+  "zh": "上海野生动物园",
+  "area": "Pudong",
+  "tip": "Allow a full morning for the park.",
+  "loc": [
+   31.05329,
+   121.7229
+  ],
+  "icon": 5
+ }
+]
