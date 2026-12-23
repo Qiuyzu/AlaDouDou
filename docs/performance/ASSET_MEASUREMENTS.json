@@ -1,0 +1,308 @@
+{
+  "image_experiment": [
+    {
+      "file": "public/guides.png",
+      "png_bytes": 2472474,
+      "lossless_bytes": 1839040,
+      "q82_bytes": 188088
+    },
+    {
+      "file": "public/land.png",
+      "png_bytes": 2776446,
+      "lossless_bytes": 2083428,
+      "q82_bytes": 544622
+    },
+    {
+      "file": "public/town.png",
+      "png_bytes": 2734992,
+      "lossless_bytes": 1681670,
+      "q82_bytes": 446644
+    }
+  ],
+  "map_layers": {
+    "rings": {
+      "rows": 16,
+      "json_bytes": 71614
+    },
+    "water": {
+      "rows": 126,
+      "json_bytes": 117219
+    },
+    "street": {
+      "rows": 43049,
+      "json_bytes": 2159387
+    },
+    "major": {
+      "rows": 23274,
+      "json_bytes": 1122140
+    },
+    "building": {
+      "rows": 10528,
+      "json_bytes": 1600586
+    },
+    "river": {
+      "rows": 53,
+      "json_bytes": 17805
+    },
+    "park": {
+      "rows": 190,
+      "json_bytes": 60147
+    },
+    "labels": {
+      "rows": 2883,
+      "json_bytes": 119522
+    }
+  },
+  "note": "image_experiment records the earlier baseline compression. current_runtime records the unique-place replacement. No end-to-end load time is inferred.",
+  "current_runtime": {
+    "land": {
+      "file": "public/land.webp",
+      "bytes": 806036,
+      "grid": [
+        3,
+        6
+      ],
+      "width": 887,
+      "height": 1774,
+      "quality": 88
+    },
+    "town": {
+      "file": "public/town.webp",
+      "bytes": 906010,
+      "grid": [
+        3,
+        6
+      ],
+      "width": 887,
+      "height": 1774,
+      "quality": 88
+    },
+    "guides": {
+      "file": "public/guides.webp",
+      "bytes": 78436,
+      "quality": 86,
+      "width": 768,
+      "height": 384,
+      "grid": [
+        2,
+        1
+      ]
+    },
+    "total_bytes": 4069914,
+    "unique_places": 61,
+    "citylife": {
+      "file": "public/citylife.webp",
+      "bytes": 805568,
+      "grid": [
+        3,
+        4
+      ],
+      "quality": 82
+    },
+    "waterfront": {
+      "file": "public/waterfront.webp",
+      "bytes": 596220,
+      "grid": [
+        3,
+        2
+      ],
+      "quality": 82
+    },
+    "discover": {
+      "file": "public/discover.webp",
+      "bytes": 877644,
+      "grid": [
+        3,
+        4
+      ],
+      "quality": 82
+    }
+  },
+  "runtime_geography": {
+    "source": "https://download.geofabrik.de/asia/china/shanghai-261221-free.gpkg.zip",
+    "sourceTimestamp": "2026-12-21T21:22:51Z",
+    "sourceSha256": "d724cb62fa794050b9e041287cb2f771c3ed6dd0e392ce027a1b519fb4fa8105",
+    "buildingPolygons": 155530,
+    "totalBytes": 34354209,
+    "totalGzipBytes": 7909468,
+    "manifest": "public/geography/manifest-20261221.json",
+    "manifestBytes": 80351,
+    "buildingChunks": 132,
+    "waterChunks": 163,
+    "waterPolygons": 5549,
+    "waterways": 11073,
+    "note": "Geographic chunks load by view. Original map.txt is now a separate hashed asset, no longer bundled into the main JS; gzipBytes are local encoding estimates."
+  },
+  "performance_pass": {
+    "baseline": {
+      "loads": [
+        {
+          "geographyMs": 91.3,
+          "setupMs": 26.4,
+          "firstMapMs": 892,
+          "firstArtMs": 892,
+          "drawSamples": 12,
+          "drawP50Ms": 8.8,
+          "drawP95Ms": 20.5,
+          "drawMaxMs": 34.9,
+          "chunkPreparationMs": 126.1,
+          "loadedChunks": 10,
+          "pendingChunks": 0,
+          "detailReady": true,
+          "scriptBytes": 1400629,
+          "transferBytes": 7877697,
+          "resourceCount": 20
+        },
+        {
+          "geographyMs": 93.7,
+          "setupMs": 19.8,
+          "firstMapMs": 358.7,
+          "firstArtMs": 358.7,
+          "drawSamples": 7,
+          "drawP50Ms": 11.1,
+          "drawP95Ms": 18.9,
+          "drawMaxMs": 19.7,
+          "chunkPreparationMs": 119.7,
+          "loadedChunks": 10,
+          "pendingChunks": 0,
+          "detailReady": true,
+          "scriptBytes": 1400629,
+          "transferBytes": 5700,
+          "resourceCount": 19
+        },
+        {
+          "geographyMs": 84.6,
+          "setupMs": 22.7,
+          "firstMapMs": 173.1,
+          "firstArtMs": 173.1,
+          "drawSamples": 8,
+          "drawP50Ms": 7.9,
+          "drawP95Ms": 18.8,
+          "drawMaxMs": 21,
+          "chunkPreparationMs": 99.5,
+          "loadedChunks": 10,
+          "pendingChunks": 0,
+          "detailReady": true,
+          "scriptBytes": 1400629,
+          "transferBytes": 5700,
+          "resourceCount": 19
+        }
+      ],
+      "pan": {
+        "drawSamples": 24,
+        "drawP50Ms": 13.7,
+        "drawP95Ms": 18.8,
+        "drawMaxMs": 21
+      },
+      "width": 1280,
+      "height": 720
+    },
+    "optimized": {
+      "loads": [
+        {
+          "shellMs": 355.1,
+          "geographyMs": 223.8,
+          "setupMs": 27.9,
+          "firstMapMs": 822.3,
+          "firstArtMs": 822.3,
+          "drawSamples": 11,
+          "drawP50Ms": 7.5,
+          "drawP95Ms": 21,
+          "drawMaxMs": 21.3,
+          "chunkPreparationMs": 114.8,
+          "loadedChunks": 10,
+          "detailReady": true,
+          "scriptBytes": 93634,
+          "transferBytes": 7878078,
+          "resourceCount": 21
+        },
+        {
+          "shellMs": 63.1,
+          "geographyMs": 134,
+          "setupMs": 16.8,
+          "firstMapMs": 312.7,
+          "firstArtMs": 312.7,
+          "drawSamples": 7,
+          "drawP50Ms": 9.6,
+          "drawP95Ms": 16.4,
+          "drawMaxMs": 82.3,
+          "chunkPreparationMs": 89.1,
+          "loadedChunks": 10,
+          "detailReady": true,
+          "scriptBytes": 93634,
+          "transferBytes": 6300,
+          "resourceCount": 21
+        },
+        {
+          "shellMs": 30.5,
+          "geographyMs": 89.4,
+          "setupMs": 15.3,
+          "firstMapMs": 161.1,
+          "firstArtMs": 161.1,
+          "drawSamples": 7,
+          "drawP50Ms": 6.7,
+          "drawP95Ms": 14.6,
+          "drawMaxMs": 14.8,
+          "chunkPreparationMs": 75.1,
+          "loadedChunks": 10,
+          "detailReady": true,
+          "scriptBytes": 93634,
+          "transferBytes": 6300,
+          "resourceCount": 21
+        }
+      ],
+      "pan": {
+        "drawSamples": 23,
+        "drawP50Ms": 13.5,
+        "drawP95Ms": 14.6,
+        "drawMaxMs": 14.9
+      },
+      "width": 1280,
+      "height": 720
+    },
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "shellMs": 201.6,
+      "geographyMs": 92.2,
+      "setupMs": 18.2,
+      "firstMapMs": 360.9,
+      "firstArtMs": 360.9,
+      "drawSamples": 7,
+      "drawP50Ms": 6.3,
+      "drawP95Ms": 14.5,
+      "drawMaxMs": 32.1,
+      "chunkPreparationMs": 80.7,
+      "loadedChunks": 10,
+      "scriptBytes": 93634,
+      "transferBytes": 6300,
+      "resourceCount": 21
+    },
+    "conditions": "Local production preview, unthrottled desktop browser; first run after build then normal cached reloads, not real iPhone or mainland/public network. drawP95Ms uses sorted[floor((n-1)*0.95)] on a small bounded sample; draw durations exclude diagnostic serialization and are not frame intervals/FPS. Retry test navigation excluded.",
+    "limits": "Full base map remains 5,268,497 bytes as a separate hashed asset; total initial map/resource transfer stayed ~7.88MB on the first observed runs. Heap/GPU memory and one-second public load target not demonstrated.",
+    "buildAssets": [
+      {
+        "file": "engine-M8wWENuL.js",
+        "bytes": 18930,
+        "gzipBytes": 8822
+      },
+      {
+        "file": "index-BpwVg_Qz.css",
+        "bytes": 12977,
+        "gzipBytes": 3850
+      },
+      {
+        "file": "index-D6gEUNUa.js",
+        "bytes": 273167,
+        "gzipBytes": 84471
+      },
+      {
+        "file": "map-CwVG9QoK.txt",
+        "bytes": 5268497,
+        "gzipBytes": 1297905
+      }
+    ]
+  }
+}

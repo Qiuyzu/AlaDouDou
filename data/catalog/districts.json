@@ -1,0 +1,258 @@
+[
+  {
+    "id": "huangpu",
+    "name": {
+      "en": "Huangpu",
+      "zh": "黄浦区"
+    },
+    "administrativeCode": 310101,
+    "bounds": {
+      "south": 31.18985,
+      "west": 121.45218,
+      "north": 31.24616,
+      "east": 121.50552
+    },
+    "boundaryIndex": 0,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "xuhui",
+    "name": {
+      "en": "Xuhui",
+      "zh": "徐汇区"
+    },
+    "administrativeCode": 310104,
+    "bounds": {
+      "south": 31.10272,
+      "west": 121.38686,
+      "north": 31.2221,
+      "east": 121.47148
+    },
+    "boundaryIndex": 1,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "changning",
+    "name": {
+      "en": "Changning",
+      "zh": "长宁区"
+    },
+    "administrativeCode": 310105,
+    "bounds": {
+      "south": 31.18136,
+      "west": 121.32726,
+      "north": 31.24575,
+      "east": 121.43485
+    },
+    "boundaryIndex": 2,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "jingan",
+    "name": {
+      "en": "Jing’an",
+      "zh": "静安区"
+    },
+    "administrativeCode": 310106,
+    "bounds": {
+      "south": 31.21636,
+      "west": 121.414,
+      "north": 31.32328,
+      "east": 121.4785
+    },
+    "boundaryIndex": 3,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "putuo",
+    "name": {
+      "en": "Putuo",
+      "zh": "普陀区"
+    },
+    "administrativeCode": 310107,
+    "bounds": {
+      "south": 31.22048,
+      "west": 121.32184,
+      "north": 31.30458,
+      "east": 121.44687
+    },
+    "boundaryIndex": 4,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "hongkou",
+    "name": {
+      "en": "Hongkou",
+      "zh": "虹口区"
+    },
+    "administrativeCode": 310109,
+    "bounds": {
+      "south": 31.24389,
+      "west": 121.45551,
+      "north": 31.31793,
+      "east": 121.51327
+    },
+    "boundaryIndex": 5,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "yangpu",
+    "name": {
+      "en": "Yangpu",
+      "zh": "杨浦区"
+    },
+    "administrativeCode": 310110,
+    "bounds": {
+      "south": 31.24901,
+      "west": 121.48092,
+      "north": 31.34884,
+      "east": 121.5653
+    },
+    "boundaryIndex": 6,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "minhang",
+    "name": {
+      "en": "Minhang",
+      "zh": "闵行区"
+    },
+    "administrativeCode": 310112,
+    "bounds": {
+      "south": 30.97801,
+      "west": 121.2355,
+      "north": 31.26164,
+      "east": 121.57107
+    },
+    "boundaryIndex": 7,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "baoshan",
+    "name": {
+      "en": "Baoshan",
+      "zh": "宝山区"
+    },
+    "administrativeCode": 310113,
+    "bounds": {
+      "south": 31.26706,
+      "west": 121.29542,
+      "north": 31.51387,
+      "east": 121.52113
+    },
+    "boundaryIndex": 8,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "jiading",
+    "name": {
+      "en": "Jiading",
+      "zh": "嘉定区"
+    },
+    "administrativeCode": 310114,
+    "bounds": {
+      "south": 31.22916,
+      "west": 121.10212,
+      "north": 31.49864,
+      "east": 121.37624
+    },
+    "boundaryIndex": 9,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "pudong",
+    "name": {
+      "en": "Pudong",
+      "zh": "浦东新区"
+    },
+    "administrativeCode": 310115,
+    "bounds": {
+      "south": 30.77951,
+      "west": 121.45289,
+      "north": 31.39681,
+      "east": 122.00829
+    },
+    "boundaryIndex": 10,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "jinshan",
+    "name": {
+      "en": "Jinshan",
+      "zh": "金山区"
+    },
+    "administrativeCode": 310116,
+    "bounds": {
+      "south": 30.67779,
+      "west": 120.98481,
+      "north": 30.95321,
+      "east": 121.4743
+    },
+    "boundaryIndex": 11,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "songjiang",
+    "name": {
+      "en": "Songjiang",
+      "zh": "松江区"
+    },
+    "administrativeCode": 310117,
+    "bounds": {
+      "south": 30.89665,
+      "west": 121.02044,
+      "north": 31.1649,
+      "east": 121.3674
+    },
+    "boundaryIndex": 12,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "qingpu",
+    "name": {
+      "en": "Qingpu",
+      "zh": "青浦区"
+    },
+    "administrativeCode": 310118,
+    "bounds": {
+      "south": 30.94135,
+      "west": 120.85262,
+      "north": 31.29372,
+      "east": 121.31933
+    },
+    "boundaryIndex": 13,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "fengxian",
+    "name": {
+      "en": "Fengxian",
+      "zh": "奉贤区"
+    },
+    "administrativeCode": 310120,
+    "bounds": {
+      "south": 30.75857,
+      "west": 121.34659,
+      "north": 31.01705,
+      "east": 121.78948
+    },
+    "boundaryIndex": 14,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  },
+  {
+    "id": "chongming",
+    "name": {
+      "en": "Chongming",
+      "zh": "崇明区"
+    },
+    "administrativeCode": 310151,
+    "bounds": {
+      "south": 31.25747,
+      "west": 121.11384,
+      "north": 31.87463,
+      "east": 122.24292
+    },
+    "boundaryIndex": 15,
+    "boundarySource": "Preserved V4/DataV boundary; approximate WGS84, camera framing only"
+  }
+]

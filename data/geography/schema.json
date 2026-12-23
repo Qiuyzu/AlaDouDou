@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AlaDouDou readable Shanghai geography",
+  "type": "object",
+  "required": ["metadata", "buildings", "waterAreas", "waterways"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "metadata": {"type": "object", "required": ["schemaVersion", "version"], "properties": {"schemaVersion": {"const": 1}, "version": {"type": "string"}, "runtimeCellSize": {"type": "number", "exclusiveMinimum": 0}}},
+    "buildings": {"type": "array", "items": {"$ref": "#/$defs/polygon"}},
+    "waterAreas": {"type": "array", "items": {"$ref": "#/$defs/polygon"}},
+    "waterways": {"type": "array", "items": {"type": "object", "required": ["id", "points"], "properties": {"id": {"type": "string"}, "points": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/point"}}}}}
+  },
+  "$defs": {
+    "point": {"type": "object", "required": ["latitude", "longitude"], "properties": {"latitude": {"type": "number", "minimum": -90, "maximum": 90}, "longitude": {"type": "number", "minimum": -180, "maximum": 180}}},
+    "ring": {"type": "array", "minItems": 4, "items": {"$ref": "#/$defs/point"}},
+    "polygon": {"type": "object", "required": ["id", "exteriorRing", "interiorRings"], "properties": {"id": {"type": "string"}, "exteriorRing": {"$ref": "#/$defs/ring"}, "interiorRings": {"type": "array", "items": {"$ref": "#/$defs/ring"}}}}
+  }
+}

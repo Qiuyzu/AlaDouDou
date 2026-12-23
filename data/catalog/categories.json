@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sights",
+    "label": "Sights"
+  },
+  {
+    "id": "nature",
+    "label": "Nature"
+  },
+  {
+    "id": "food",
+    "label": "Food"
+  },
+  {
+    "id": "city-walk",
+    "label": "City Walk"
+  },
+  {
+    "id": "shopping",
+    "label": "Shopping"
+  }
+]

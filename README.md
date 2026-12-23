@@ -1,183 +1,126 @@
-# AlaDouDou · 阿拉兜兜 🐈 🪽
+# AlaDouDou · 阿拉兜兜
 
-**用插画地图，陪国际旅客慢慢逛上海。**
+AlaDouDou 是面向国际旅客的互动上海旅行指南。三花猫 **DouDou** 和海鸥 **OuOu** 陪伴用户探索真实地理位置上的插画地图；界面 English-first，保留中文地名。视觉目标为 Watercolour + Pixel Art，以及 2.5D 地标。
 
-AlaDouDou 是一个 English-first 的互动上海旅行指南，保留中文地名，让旅客既能探索景点，也方便向当地人问路。由三花猫 **DouDou** 和海鸥 **OuOu** 陪伴，以 **50% Watercolour + 50% Pixel Art** 为视觉目标，结合 **2.5D** 地标插画。
+当前是 React + TypeScript + Vite 的 **frontend-only web app**：支持连续 zoom/pan、地点详情、中英文搜索、分类、16 区 district dropdown、收藏、按天排行程及 Amap/Baidu 搜索链接。Desktop 使用旅行手册 sidebar，mobile 使用地图优先的 bottom sheet。轻量 mascot animation 已实现，并尊重 reduced motion。
 
-当前为 **V4 prototype / frontend-only**。重点是设计、地图体验和本地旅行计划；backend 仅做研究和规划，尚未接入。
+已加入 PWA manifest、iPhone Home Screen 安装说明及 production-only Service Worker。尚未接入 backend、Auth 或 IndexedDB。数据完整性与入口坐标仍需逐项审核；插画建筑高度和装饰不代表测量结果。
 
-## 目前可以做什么？
+## 本地运行
 
-- 在 OpenStreetMap-based 地理图层上连续 zoom / pan，探索上海和市中心。
-- 切换插画／街道视图，点击景点或 cluster 查看详情。
-- 用英文或中文搜索 33 个示例景点，例如 `The Bund`、`外滩`。
-- 收藏景点，把景点加入不同日期的行程，并调整顺序。
-- 用 `localStorage` 在当前 browser origin 保存收藏和行程。
-- 打开 Amap／Baidu Maps 的中文关键词搜索链接；目标和 app fallback 尚待实机验证。
-- Desktop 使用侧边栏；Mobile 使用底部导航和可收起的 bottom sheet。
-
-目前没有 login、云端同步、IndexedDB、Service Worker 或完整 offline support。地图和插画的视觉表现已存在，50/50 风格比例仍需要 art review。景点位置是示例坐标，不是已经核实的入口或 navigation route。
-
-## Tech stack
-
-| 层 | 当前实现 |
-| --- | --- |
-| UI | React + TypeScript |
-| Local development / build | Vite |
-| Map engine | 自定义 Canvas 2D + Web Mercator |
-| Geography | 本地 OSM-derived JSON；另含 DataV 行政边界 |
-| Illustration | PNG sprite sheets + Canvas pigment texture |
-| Guest storage | localStorage |
-| Future backend | Supabase Auth + PostgreSQL + RLS，暂缓实施 |
-| Future hosting | Cloudflare Pages + custom domain，尚未部署 |
-
-## Local 运行：一步一步
-
-需要 Node.js **22.12+** 和 npm；本次验证环境为 Node **24.8.0**、npm **11.6.0**。使用已有 local 文件夹，不需要 clone repository。
-
-**1. 打开 Terminal，进入项目：**
+在原目录运行，不需要 clone。已验证 Node 24.8.0；已有 dependencies 时可以直接启动。
 
 ```sh
 cd /Users/qiu/Desktop/MyWebsite/AlaDouDou
-```
-
-**2. 按 lockfile 安装 dependencies：**
-
-```sh
 npm ci
-```
-
-首次安装需要网络连接 npm registry。不要使用 `npm update` 代替，以免无意改变 baseline dependencies。
-
-**3. 启动 local development server：**
-
-```sh
 npm run dev -- --host 127.0.0.1
 ```
 
-打开 Terminal 显示的 URL，通常为 [http://127.0.0.1:5173](http://127.0.0.1:5173)。端口被占用时 Vite 可能选择另一个端口。按 `Ctrl+C` 停止。修改 source 后 Vite 会自动更新页面。
+打开 Terminal 输出的 URL。当前已有 dev server 使用 `http://127.0.0.1:5174`；默认端口被占用时 Vite 会选择其他端口。修改代码会自动更新；Ctrl+C 停止自己启动的 server。
 
-**4. 检查 TypeScript，再生成 production build：**
-
-```sh
-npm test
-npm run build
-```
-
-**5. 在本地预览 build（不会 deploy）：**
-
-```sh
-npm exec vite preview -- --host 127.0.0.1
-```
-
-打开显示的 URL，通常为 [http://127.0.0.1:4173](http://127.0.0.1:4173)。不要直接双击 `dist/index.html` 代替 HTTP server。
-
-| Command | 用途 |
+| Command | 作用 |
 | --- | --- |
-| `npm ci` | 使用现有 package-lock.json 安装 dependencies |
-| `npm run dev` | 开发预览，支持自动更新 |
-| `npm test` | TypeScript typecheck；目前不是完整 unit test suite |
-| `npm run build` | 生成 dist/；不会上传或发布 |
-| `npm exec vite preview -- --host 127.0.0.1` | 用现有 Vite 预览 build |
-| `python3 smoke.py http://127.0.0.1:5173` | 运行已有 browser smoke test；另需 Python Playwright + Chromium |
+| `npm run dev` | 先生成地图 runtime 数据，再启动 Vite |
+| `npm test` | TypeScript + data-driven unit tests |
+| `npm run build` | 生成地图数据、production `dist/` 和版本化 Service Worker，不部署 |
+| `npm run icons:build` | 重建代码生成的 180/192/512px pixel A app icons |
+| `npm run preview -- --host 127.0.0.1` | 本地预览已生成的 build |
+| `npm run data:build` | 从统一地理源生成按区域加载的数据块；未修改时跳过 |
+| `npm run data:check` | 完整检查源与生成数据一致，不写文件 |
+| `npm run data:export` | 生成未来 backend 使用的公开 catalogue JSON |
 
-当前不需要 `.env`、Supabase account、API key 或 database。Dev 和 preview 是不同 origin，因此 localStorage 收藏不会自动共用；从 IP 改成 localhost、换 port 或 domain 也会影响数据可见性。清除 browser site data 会删除本地收藏和行程。
+当前无需 `.env`、API key 或云端账号。`localhost`、`127.0.0.1`、不同端口是不同 origin，收藏不会自动共用；清除 site data 会删除该 origin 的本地行程。
 
-## 文件夹和文件导览
+## 文件导览
 
 ```text
 AlaDouDou/
-├── src/                         # 当前 frontend source
-│   ├── main.tsx                 # React UI、搜索、收藏和行程、本地 storage
-│   ├── engine.ts                # Canvas map、projection、camera、cluster、hit test
-│   ├── style.css                # Palette、typography、desktop/mobile layouts
-│   ├── places.json              # 33 个示例景点：英文／中文／坐标／tip／icon
-│   └── map.txt                  # 实际为 JSON：地理图层与道路名称
-├── public/                      # 原样复制到 build 的静态插画
-│   ├── guides.png               # DouDou / OuOu character sprite sheet
-│   ├── land.png                 # Landmark sprite sheet
-│   └── town.png                 # Town / category sprite sheet
-├── docs/
-│   ├── README-V4-original.md    # 原始 V4 README，完整保留
-│   ├── V4-baseline-sha256.json  # 原始文件 integrity manifest
-│   ├── TECHNICAL_AUDIT.md       # Phase 1 audit 与 technical debt
-│   ├── INFRASTRUCTURE_RESEARCH.md # 大陆／海外、免费方案、backend 研究
-│   ├── PERFORMANCE_PLAN.md      # 地图／图片加载优化方案与实验说明
-│   └── ASSET_MEASUREMENTS.json  # 本地图片压缩与图层大小实测
-├── index.html                   # Browser entry / React mount point
-├── package.json                 # Dependencies 和 npm commands
-├── package-lock.json            # 固定 dependency resolution
-├── tsconfig.json                # TypeScript 配置
-├── smoke.py                     # 已有 Playwright browser test
-├── .gitignore                   # 排除 dependencies、build、cache、secrets
-├── AGENTS.md                    # 后续 coding agent 必须遵守的规则
-├── PRD.md                       # Product requirements 与阶段范围
-├── ARCHITECTURE.md              # 当前 engine 与未来技术分层
-├── DESIGN_SYSTEM.md             # 视觉规则、responsive 布局与交互
-├── DATABASE.md                  # localStorage 现状与未来 data/Auth/RLS
-├── BACKLOG.md                   # 优先级、阶段任务、acceptance criteria
-├── ROADMAP.md                   # 开发顺序与依赖
-├── TESTING.md                   # 检查方法、实测结果与未完成测试
-├── DEPLOYMENT.md                # 未来部署步骤；当前不部署
-└── README.md                    # 项目入口文档
+├── src/
+│   ├── main.tsx                 # React entry
+│   ├── app/                     # App.tsx：交互；styles.css：布局与主题
+│   ├── components/              # Glyph、PlaceIcon、DistrictSelector
+│   ├── domain/catalogue.ts       # 数据类型、ID lookup、搜索及分类规则
+│   ├── pwa/                     # usePwa：注册/状态；service-worker：缓存模板
+│   ├── storage/guest.ts          # localStorage 校验、保存、未来导出
+│   └── map/                     # engine、geometry、illustration
+├── data/
+│   ├── catalog/                 # places、categories、districts、artwork JSON
+│   ├── geography/               # shanghai.json：统一可读源；schema.json：字段约束
+│   ├── baseline/map-v4.json      # byte-identical 原始 V4 地图
+│   ├── artwork/original/        # 原始 PNG，不进入网页 build
+│   ├── exports/                 # 自动生成 backend 导出，Git 忽略
+│   └── README.md                # 数据编辑指南
+├── public/
+│   ├── art/landmarks/           # 压缩 WebP 地标 atlases
+│   ├── art/mascots/             # 透明 mascot atlas
+│   ├── data/geography/          # 自动生成的分区数据，Git 忽略
+│   ├── manifest.webmanifest     # Home Screen 名称、启动模式和 icons
+│   └── icons/                  # 本地生成的安装图标
+├── scripts/                    # 数据生成与导出；lib/ 共享转换逻辑
+├── tests/
+│   ├── unit/                    # catalogue、guest、geography tests
+│   └── browser/smoke.py          # 既有 Python browser smoke（需独立工具环境）
+├── docs/                        # 按 product/architecture/design 等主题分类
+├── AGENTS.md                    # 协作规则
+├── index.html                   # HTML entry
+├── package.json / package-lock.json
+└── tsconfig.json
 ```
 
-`node_modules/`、`dist/`、`.audit-npm-cache/` 和 `.audit-assets/` 是 local generated files，已被 `.gitignore` 排除，不上传 GitHub。目前没有 `backend/`、`supabase/` 或 `components/` 文件夹；以后按需要逐步提取，不假装已经实现。
+`node_modules/`、`dist/`、生成数据和本地 audit caches 不属于手工维护的 source。完整文档入口见 [docs/README.md](docs/README.md)，本地改动汇总见 [CHANGELOG](docs/CHANGELOG.md)。
 
-## 当前 Architecture diagram
-
-```mermaid
-flowchart TD
-    HTML[index.html] --> UI[React App · main.tsx]
-    CSS[style.css · responsive layouts] --> UI
-    PLACES[places.json · 33 places] --> UI
-    PLACES --> ENGINE[engine.ts · Canvas 2D]
-    GEO[map.txt · bundled geography] --> ENGINE
-    ART[public PNG sprite sheets] --> ENGINE
-    ART --> UI
-    UI -->|filtered IDs / selected / saved / trip| ENGINE
-    ENGINE -->|place selection / scale label| UI
-    UI <-->|saved + days| LS[(localStorage)]
-    UI -->|user opens external search| NAV[Amap / Baidu]
-```
-
-同一份 geographic projection 同时决定地图、插画底部位置和 tap targets；不是把一张整幅地图图片放大。详细说明见 [ARCHITECTURE.md](ARCHITECTURE.md)。
-
-## 未来分层 diagram（规划，未实现）
+## 数据如何流动
 
 ```mermaid
 flowchart LR
-    GH[GitHub · source and version history] -->|authorised build/deploy later| STATIC[Pages + custom domain · static assets]
-    STATIC --> APP[Browser frontend]
-    APP <-->|guest / offline data| IDB[(IndexedDB)]
-    APP -->|optional sign-in and sync| API[Supabase Auth / Data API]
-    API --> RLS[PostgreSQL grants + RLS]
-    RLS --> DB[(Private favourites and trips)]
+  Catalogue[data/catalog JSON] --> Domain[Typed catalogue + stable ID lookup]
+  Domain --> UI[React UI]
+  Domain --> Map[Async Canvas renderer]
+  UI <-->|saved + days| Local[(localStorage)]
+  UI <-->|camera / selection| Map
+  Canonical[data/geography/shanghai.json] --> Build[data:build]
+  Build --> Chunks[public/data/geography]
+  Chunks -->|visible regions only| Map
+  Baseline[hashed V4 baseline] --> Map
+  Art[local WebP atlases] --> Map
 ```
 
-GitHub 用来保存 source，并不要求旅客从 GitHub 下载图片。未来 build 会把静态文件交给 hosting/CDN。公开地图和插画不需要绕过 Auth/database 才能打开；私人收藏、账号和云端同步留在 backend 的同一套权限边界内。
+统一地理源约 83 MB，**不进入浏览器 bundle 或 dist**。Dev/build 自动生成约 34 MB 的全部分区资源；网页只按视野加载需要的区域，最多三个并发请求。保留小 runtime chunks 是为了加载速度，不需要逐个手动编辑。尚未证明公网或大陆手机能一秒加载。
 
-## 性能与跨地区访问
+## iPhone Home Screen / PWA
 
-V4 的 production JavaScript 约 **5.51 MB raw / 1.39 MB gzip**，三张 PNG 合计约 **7.98 MB**；它们不是已测得的实际 load time。下一步建议：图片先比较 WebP，再把地图按初始视野、zoom level 和区域按需加载，最后增加版本化 cache。原始素材继续保留，不牺牲地图对应关系或视觉方向。
+在 Safari 打开未来的 HTTPS 网站，点 Share → Add to Home Screen；如有 Open as Web App，保持开启，再点 Add。应用内 Explore 列表有可展开的安装说明。参考 [Apple 官方步骤](https://support.apple.com/guide/iphone/iphea86e5236/ios)。不会上传 App Store，也不需要购买 Apple Developer membership。
 
-当前推荐先维持 frontend-only，后续以 **Pages Free + custom domain** 测试大陆和海外。`.cn` / `.hk` 是域名后缀，不等于 server 在该地区。你的 portfolio 已在上海无需 VPN 打开，是有用的实测案例；AlaDouDou 仍需要对自己的 domain 和 backend 逐项验证。研究、来源、备选方案见 [Infrastructure research](docs/INFRASTRUCTURE_RESEARCH.md)；优化步骤见 [Performance plan](docs/PERFORMANCE_PLAN.md)。
+开发模式 `npm run dev` 不注册 Service Worker，避免热更新被旧缓存干扰。用 `npm run build` 后的 `npm run preview -- --host 127.0.0.1` 验证 production PWA。电脑 localhost 可测试 Service Worker；iPhone 不能访问电脑的 localhost，普通 LAN HTTP 也不是完整 PWA secure-context 验证。正式手机验证需要可访问的 HTTPS 地址，当前没有部署/购买服务。
 
-## Development phases
+Production 预缓存界面、JS/CSS、安装图标和 mascot；基线地图与地标图片按访问缓存，地理 chunks 最多保留 24 个资源条目。首次成功保存后重新在线打开、浏览需要的区域，再离线检查。未访问地区可能缺少细节，浏览器也可能回收缓存；这不是完整全上海 offline package。收藏/行程仍存 localStorage，不会进入公共资源 cache。Home Screen app 与浏览器可能拥有独立本地存储。
 
-1. **Foundation：** 阅读 V4、保留 baseline、建立文档和 local 验证。
-2. **Frontend design / hardening：** 优先设计、responsive、地图交互与本地数据可靠性。
-3. **Performance / content：** 图片压缩、地图按需加载、数据与插画核实。
-4. **Offline：** 再加入 IndexedDB 和明确的 offline download。
-5. **Backend（暂缓）：** 验证大陆连通性后，再实现可选 Auth、PostgreSQL、RLS 和 sync。
-6. **Release：** 收到独立部署授权后，才进行 hosting、domain 配置和上线。
+新版本等待旧 tabs/app 全部关闭才接管，不强制刷新用户正在编辑的行程。详见 [PWA 文档](docs/architecture/PWA.md)。
 
-详细任务和验收见 [BACKLOG.md](BACKLOG.md) / [ROADMAP.md](ROADMAP.md)。高级 animation、Xiaohongshu、WeChat、AI itinerary generation、实时 social extraction 均延后。
+## 改地点、分类和地区
 
-## Baseline、数据来源与协作规则
+- 地点：编辑 [data/catalog/places.json](data/catalog/places.json)。每个地点保存 `id`、`name.en/zh`、`districtId`、`categoryId`、`description`、具名 `location.latitude/longitude`、`art` 和来源信息。
+- 分类：编辑 `data/catalog/categories.json`，界面自动生成 filters；地点引用其 ID。
+- 地区：编辑 `data/catalog/districts.json`；dropdown 和 camera bounds 使用同一配置。All Shanghai 显示全部，右下方圆形 Go to city centre 返回市中心；地区选择过滤地图上的所有 POI，Explore 列表同步筛选。Saved/My trip 列表仍保留跨区内容，不删除任何收藏/行程。
+- 图标：编辑 `data/catalog/artwork.json` 的 atlas 配置及地点 `art.sheet/cell`。图标、地图点击位置和地点身份分开管理。
+- 地理轮廓：只编辑统一源，运行 `npm run data:build`。坐标、holes、来源和字段说明见 [data/README.md](data/README.md)。
 
-原始 source、package files、地图数据和插画保持原样；原始 README 保存在 [docs/README-V4-original.md](docs/README-V4-original.md)，可用 [checksum manifest](docs/V4-baseline-sha256.json) 检查。Initialization 将它们纳入第一个 Git commit；没有 clone 或另建 repository。
+**ID 是稳定身份，不是 array index。** 调整数组顺序或添加新地点不会改变旧收藏。不要重用已发布 ID。移除地点会让旧本地引用在下次校验时被忽略；需要保留历史的下线功能仍待开发。
 
-OSM-derived 图层／景点资料：© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)，原 README 标明来自 [Geofabrik Shanghai](https://download.geofabrik.de/asia/china/shanghai.html)。行政边界另来自 [Alibaba DataV](https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json)，原 README 称做过近似 WGS84 调整。数据日期、处理流程、边界和插画授权仍需核实。本 repository 不附带一份覆盖所有素材的通用 licence。
+测试检查数据关系和行为，不锁死地点数量、顺序或分类数量。正常添加有效地点/分类无需重写测试；改变字段结构或交互契约时，应同步 adapter 和相关 tests。
 
-**仅本次 initialization 获准 commit 并 push 到 main。之后每次 commit/push 都需用户明确授权；不自动部署、购买服务或创建云端资源。** 应用内文案保持 English-first；面向项目拥有者的解释优先中文，technical terms 使用 English。
+## 以后迁移 backend
+
+当前公开 catalogue 使用 JSON，私人收藏/行程使用 JSON 序列化的 localStorage，**没有云端数据库**。`data:export` 输出带字段名、稳定 `place-N` ID 和 `legacy_id` 的公开表数据，供未来 import。Guest transport adapter 保留收藏和 stop 顺序；尚无用户同步接口。
+
+未来 PostgreSQL 将采用 `places/categories/districts`、`saved_places`、`trips/trip_days/trip_stops` 等关联表；JSON 是传输格式，不表示把所有账户数据塞进一个 JSON 文件。Supabase Auth + RLS、IndexedDB 和完整 offline sync 均属后续阶段。详见 [DATABASE.md](docs/architecture/DATABASE.md)。
+
+## Baseline 与下一阶段
+
+原始地图、PNG 和初始化历史保留在原 repository，文件只是按职责移动。校验记录：[baseline manifest](docs/audit/V4-baseline-sha256.json)；原始 [README](docs/audit/README-V4-original.md) 与 [technical audit](docs/audit/TECHNICAL_AUDIT.md) 保留历史路径。当前架构见 [ARCHITECTURE.md](docs/architecture/ARCHITECTURE.md)。
+
+PWA shell / 安装入口和有上限的资源缓存已实现；下一阶段优先用真实 iPhone 的 HTTPS 地址验证安装、standalone、安全区域和更新，再实测 mobile load 和大陆连通性。高级 mascot sprite-frame animation、AI itinerary、WeChat、Xiaohongshu 等延期；已实现的轻量 animation 会保留。任务和验收见 [BACKLOG](docs/product/BACKLOG.md) 与 [ROADMAP](docs/product/ROADMAP.md)。
+
+地图 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，derived geography 使用 [ODbL](https://opendatacommons.org/licenses/odbl/1-0/)，行政轮廓沿用 V4/DataV 的近似 WGS84 数据。不是所有上海建筑都已被 OSM 收录；普通建筑为真实 footprint 上的程序化插画，不是逐栋照片复刻。
+
+仅在本地原目录开发。**不 commit、push、deploy 或创建付费/云端服务，除非用户再次明确授权。**

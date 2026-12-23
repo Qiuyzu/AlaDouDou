@@ -1,0 +1,37 @@
+[
+  {
+    "id": "land",
+    "file": "/art/landmarks/land.webp",
+    "columns": 3,
+    "rows": 6
+  },
+  {
+    "id": "town",
+    "file": "/art/landmarks/town.webp",
+    "columns": 3,
+    "rows": 6,
+    "decorations": {
+      "greenTree": 15,
+      "ferry": 16,
+      "pinkTree": 17
+    }
+  },
+  {
+    "id": "citylife",
+    "file": "/art/landmarks/citylife.webp",
+    "columns": 3,
+    "rows": 4
+  },
+  {
+    "id": "waterfront",
+    "file": "/art/landmarks/waterfront.webp",
+    "columns": 3,
+    "rows": 2
+  },
+  {
+    "id": "discover",
+    "file": "/art/landmarks/discover.webp",
+    "columns": 3,
+    "rows": 4
+  }
+]

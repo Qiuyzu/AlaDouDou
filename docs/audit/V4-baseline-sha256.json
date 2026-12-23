@@ -1,0 +1,27 @@
+{
+  "captured": "2026-12-22T01:53:43.559018",
+  "algorithm": "sha256",
+  "original_files": {
+    "README.md": "63169e01b2a86b49d48335c9ba1a4f7c95b45691bb6051d228a8970176c4f8d4",
+    "index.html": "099fc9c21891db5b0b42b1986088c377560e9389e9e83c5555307e32734facfc",
+    "package.json": "b64e7b0f591a3e5ca038a4202968a35a1c88fc1a84ae4530d5b3393d28256c38",
+    "package-lock.json": "fe8a064ffffc604e525848c6846bbb6aebeb557d02b5407ab8eec4a1ddc5c372",
+    "tsconfig.json": "97b30de8ee51e9211d049a30d974777169fc56f74ad79d8590e398177aa07e56",
+    "smoke.py": "590b2d8a1072d65e33195b113f112621b94330bdd1bd3d10d87322a4b6589fc4",
+    "src/main.tsx": "a9eb1ab0d8d1fd23c937e8592e9a68e797bf7e32cbacb457829b5939b2bcd15a",
+    "src/engine.ts": "f85403bfa62d583db13aa6a39d35aa477037e93c00ce382f72f7731975f72b49",
+    "src/style.css": "e218e0672ddccc321786b5fc0ff29a21da04b6340ca472064967b26e53031a83",
+    "src/places.json": "c0875a7fb530155465e9b77235d75ad27591e1551be3e2514ce137f31e851cd0",
+    "src/map.txt": "9fe3b0298d9f71d452ea0cb96ad754265005ebdeaa2efebcd855798d612f7254",
+    "public/guides.png": "10c658badff09b8660e0eebc0db24c0c1b7b0285ddcdd175b5f9457915c545f7",
+    "public/land.png": "d53c35a20584ee864776f5345f9c588e0883750183b653b3a7c6eb23ce9842ad",
+    "public/town.png": "db948e7e26025e754e70d0f6f3d291afe8edeb74aa993b6e8657108fdb41673f"
+  },
+  "note": "Original checksums remain unchanged. See relocations for preserved assets; application source has evolved and the initialization commit is the historical baseline.",
+  "relocations": {
+    "src/map.txt": "data/baseline/map-v4.json",
+    "public/land.png": "data/artwork/original/land.png",
+    "public/town.png": "data/artwork/original/town.png",
+    "public/guides.png": "data/artwork/original/guides.png"
+  }
+}

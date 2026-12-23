@@ -1,0 +1,1441 @@
+[
+  {
+    "id": 0,
+    "name": {
+      "en": "The Bund",
+      "zh": "外滩"
+    },
+    "districtId": "huangpu",
+    "categoryId": "sights",
+    "description": "Walk the riverfront and look east for the pink spheres of the Oriental Pearl Tower.",
+    "location": {
+      "latitude": 31.23518,
+      "longitude": 121.48809
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 0,
+      "subject": "Customs House clock tower and domed waterfront facade",
+      "reference": "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 1,
+    "name": {
+      "en": "Yu Garden",
+      "zh": "豫园"
+    },
+    "districtId": "huangpu",
+    "categoryId": "sights",
+    "description": "Pause by the ponds and look for tiny carvings along the rooflines.",
+    "location": {
+      "latitude": 31.22722,
+      "longitude": 121.48755
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 1,
+      "subject": "Yu Garden hall, rockery and pond",
+      "reference": "https://english.shanghai.gov.cn/en-ScenicSpots/index.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 2,
+    "name": {
+      "en": "People’s Square",
+      "zh": "人民广场"
+    },
+    "districtId": "huangpu",
+    "categoryId": "sights",
+    "description": "Take a quiet break among the trees before heading east towards the river.",
+    "location": {
+      "latitude": 31.23076,
+      "longitude": 121.47249
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 2,
+      "subject": "People’s Square fountain and planted plaza",
+      "reference": "https://www.meet-in-shanghai.net/en/guide/exploring-the-depths-of-huangpu-764091/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 3,
+    "name": {
+      "en": "Oriental Pearl Tower",
+      "zh": "东方明珠广播电视塔"
+    },
+    "districtId": "pudong",
+    "categoryId": "sights",
+    "description": "Look up from the base, then step back along the waterfront for a wider shot.",
+    "location": {
+      "latitude": 31.2417,
+      "longitude": 121.4953
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 3,
+      "subject": "Pink spheres and tripod legs",
+      "reference": "https://english.shanghai.gov.cn/en-Citywalk/20231226/c3c795cf933a43b7a2538a372980d24f.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 4,
+    "name": {
+      "en": "Shanghai Tower",
+      "zh": "上海中心大厦"
+    },
+    "districtId": "pudong",
+    "categoryId": "sights",
+    "description": "Follow the twist of the glass facade from street level.",
+    "location": {
+      "latitude": 31.23544,
+      "longitude": 121.5018
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 4,
+      "subject": "Twisting cylindrical glass tower with rounded crown",
+      "reference": "https://www.shanghaitower.com/news_2/14.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 5,
+    "name": {
+      "en": "Nanjing Road",
+      "zh": "南京路步行街"
+    },
+    "districtId": "huangpu",
+    "categoryId": "sights",
+    "description": "Browse the shopfronts along the pedestrian street on your way to the Bund.",
+    "location": {
+      "latitude": 31.23754,
+      "longitude": 121.47445
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 5,
+      "subject": "Historic department store and pedestrian train",
+      "reference": "https://english.shanghai.gov.cn/en-ScenicSpots/20231226/45172d56a204477195888159d4698ac8.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 6,
+    "name": {
+      "en": "Yuyuan Bazaar",
+      "zh": "豫园商城"
+    },
+    "districtId": "huangpu",
+    "categoryId": "food",
+    "description": "Food stop · Look for 小笼包 (soup dumplings). Ask for 一笼小笼包, one basket of dumplings.",
+    "location": {
+      "latitude": 31.22647,
+      "longitude": 121.48511
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 6,
+      "subject": "Traditional shopping gateway and lanterns",
+      "reference": "https://english.shanghai.gov.cn/en-PlanANightOut/20231206/04f4626499ef46cab5a5862e577e3c68.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 7,
+    "name": {
+      "en": "Yunnan South Road",
+      "zh": "云南南路美食街"
+    },
+    "districtId": "huangpu",
+    "categoryId": "food",
+    "description": "Historic food street · Official reports describe the old restaurant brands relocating in 2026. Check their current addresses before visiting; this pin marks the original street.",
+    "location": {
+      "latitude": 31.22871,
+      "longitude": 121.47697
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 7,
+      "subject": "Historic food-street shopfronts; businesses relocated",
+      "reference": "https://www.shanghai.gov.cn/nw4411/20260211/11359d7cb6ef484c86b26abdc4bd05bc.html?siteId=1",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 8,
+    "name": {
+      "en": "Shanghai Disneyland",
+      "zh": "上海迪士尼乐园"
+    },
+    "districtId": "pudong",
+    "categoryId": "sights",
+    "description": "Plan a dedicated theme park day.",
+    "location": {
+      "latitude": 31.15051,
+      "longitude": 121.6575
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 8,
+      "subject": "Enchanted Storybook Castle",
+      "reference": "https://www.shanghaidisneyresort.com/zh-cn/experience/attraction/enchanted-storybook-castle",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 9,
+    "name": {
+      "en": "Astronomy Museum",
+      "zh": "上海天文馆"
+    },
+    "districtId": "pudong",
+    "categoryId": "sights",
+    "description": "Leave time to explore the exhibits near Dishui Lake.",
+    "location": {
+      "latitude": 30.91425,
+      "longitude": 121.92373
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 9,
+      "subject": "Orbital curved building, oculus and spherical theatre",
+      "reference": "https://fegw.sh.gov.cn/type3/20210805/4c11254ccf094ad99460390190bcca62.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 10,
+    "name": {
+      "en": "Zhujiajiao",
+      "zh": "朱家角古镇"
+    },
+    "districtId": "qingpu",
+    "categoryId": "sights",
+    "description": "Follow the canals and stone bridges on foot.",
+    "location": {
+      "latitude": 31.111,
+      "longitude": 121.0475
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 10,
+      "subject": "Five-arch Fangsheng Bridge",
+      "reference": "https://www.zhujiajiao.com/cn/scenic/bridge/57_1120_666.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 11,
+    "name": {
+      "en": "Jing’an Temple",
+      "zh": "静安寺"
+    },
+    "districtId": "jingan",
+    "categoryId": "sights",
+    "description": "Look for the golden roof beside the busy shopping streets.",
+    "location": {
+      "latitude": 31.22571,
+      "longitude": 121.44007
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 11,
+      "subject": "Golden-roofed hall and ornamental pillar",
+      "reference": "https://www.meet-in-shanghai.net/cn/jingan-district/jingan-temple-382508/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 12,
+    "name": {
+      "en": "Tianzifang",
+      "zh": "田子坊"
+    },
+    "districtId": "huangpu",
+    "categoryId": "sights",
+    "description": "Explore the narrow lanes around Taikang Road.",
+    "location": {
+      "latitude": 31.21082,
+      "longitude": 121.46486
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 12,
+      "subject": "Shikumen brick lane and stone doorways",
+      "reference": "https://mzj.sh.gov.cn/jicxx/20260825/1b9ab31394e940c394589e9657199420.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 13,
+    "name": {
+      "en": "Xujiahui Park",
+      "zh": "徐家汇公园"
+    },
+    "districtId": "xuhui",
+    "categoryId": "nature",
+    "description": "Take a green break between shopping stops.",
+    "location": {
+      "latitude": 31.19894,
+      "longitude": 121.43927
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 13,
+      "subject": "Pathe red villa and preserved factory chimney",
+      "reference": "https://www.shanghai.gov.cn/xuhui/index.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 14,
+    "name": {
+      "en": "Longhua Temple",
+      "zh": "龙华寺"
+    },
+    "districtId": "xuhui",
+    "categoryId": "sights",
+    "description": "Look out for the pagoda on the approach.",
+    "location": {
+      "latitude": 31.17715,
+      "longitude": 121.44638
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 14,
+      "subject": "Seven-storey octagonal Longhua Pagoda",
+      "reference": "https://www.xuhui.gov.cn/zfjg_qzfbm_daj_bmdt/20231026/525592.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 15,
+    "name": {
+      "en": "Shanghai Zoo",
+      "zh": "上海动物园"
+    },
+    "districtId": "changning",
+    "categoryId": "nature",
+    "description": "Allow time for a long outdoor walk.",
+    "location": {
+      "latitude": 31.19941,
+      "longitude": 121.35752
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 15,
+      "subject": "Zoo landscape and panda; representative park vignette",
+      "reference": "https://www.shcn.gov.cn/col6991/20260224/1305928.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 16,
+    "name": {
+      "en": "Changfeng Park",
+      "zh": "长风公园"
+    },
+    "districtId": "putuo",
+    "categoryId": "nature",
+    "description": "Follow the water through the park.",
+    "location": {
+      "latitude": 31.22932,
+      "longitude": 121.39328
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 16,
+      "subject": "Yinchu Lake, Tiebi Hill and rowing boat",
+      "reference": "https://www.shpt.gov.cn/cfjd-jiedaozhen/cfjg-sqzc-cfjd/20171110/277404.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 17,
+    "name": {
+      "en": "North Sichuan Road Park",
+      "zh": "四川北路公园"
+    },
+    "districtId": "hongkou",
+    "categoryId": "nature",
+    "description": "Take a quiet break off the shopping street.",
+    "location": {
+      "latitude": 31.25731,
+      "longitude": 121.48135
+    },
+    "art": {
+      "sheet": "land",
+      "cell": 17,
+      "subject": "Compact urban park landscape; not a surveyed building elevation",
+      "reference": "https://www.shhk.gov.cn/xwzx/002006/20200921/6d8efe81-3f19-4718-b6c1-37d0fb0a8d79.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 18,
+    "name": {
+      "en": "Gongqing Forest Park",
+      "zh": "共青森林公园"
+    },
+    "districtId": "yangpu",
+    "categoryId": "nature",
+    "description": "Explore tree-lined paths near the river.",
+    "location": {
+      "latitude": 31.32512,
+      "longitude": 121.55145
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 0,
+      "subject": "Forest train in mature woodland",
+      "reference": "https://www.shanghai.gov.cn/ypwl/20260615/311f83104fb94f08be377409e07eec13.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 19,
+    "name": {
+      "en": "Qibao Old Town",
+      "zh": "七宝古镇"
+    },
+    "districtId": "minhang",
+    "categoryId": "food",
+    "description": "Look for street snacks around the old bridge.",
+    "location": {
+      "latitude": 31.15567,
+      "longitude": 121.35334
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 1,
+      "subject": "Qibao bell tower and canal bridge",
+      "reference": "https://www.meet-in-shanghai.net/cn/news/meet-shanghai-ancient-townqibao-ancient-town-256645/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 20,
+    "name": {
+      "en": "Gucun Park",
+      "zh": "顾村公园"
+    },
+    "districtId": "baoshan",
+    "categoryId": "nature",
+    "description": "Bring a picnic for a long afternoon.",
+    "location": {
+      "latitude": 31.34774,
+      "longitude": 121.38494
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 2,
+      "subject": "Cherry blossoms and ferris wheel",
+      "reference": "https://www.gucunpark.net/zt/2026yhj/news15.asp",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 21,
+    "name": {
+      "en": "Guyi Garden",
+      "zh": "古猗园"
+    },
+    "districtId": "jiading",
+    "categoryId": "sights",
+    "description": "Explore traditional pavilions and ponds.",
+    "location": {
+      "latitude": 31.29395,
+      "longitude": 121.31261
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 3,
+      "subject": "Garden hall, bamboo and lotus",
+      "reference": "https://lhsr.sh.gov.cn/gyxww/20210127/af6fcd95e37c4df09f3d9a8ec3b1fa15.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 22,
+    "name": {
+      "en": "Auto Museum",
+      "zh": "上海汽车博物馆"
+    },
+    "districtId": "jiading",
+    "categoryId": "sights",
+    "description": "A stop for vintage car fans in Anting.",
+    "location": {
+      "latitude": 31.28072,
+      "longitude": 121.16623
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 4,
+      "subject": "Curved glass volume, white bands and orange stripe",
+      "reference": "https://www.shautomuseum.com/Home/index/venuesOverview.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 23,
+    "name": {
+      "en": "Fengjing Old Town",
+      "zh": "枫泾古镇"
+    },
+    "districtId": "jinshan",
+    "categoryId": "sights",
+    "description": "Explore a canal town west of the centre.",
+    "location": {
+      "latitude": 30.89263,
+      "longitude": 121.01454
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 5,
+      "subject": "Three bridges and canal-side houses",
+      "reference": "https://www.shanghai.gov.cn/nw17239/20261014/bc1788b3154e4a2d951b903328ef182b.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 24,
+    "name": {
+      "en": "Jinshanzui Village",
+      "zh": "金山嘴渔村"
+    },
+    "districtId": "jinshan",
+    "categoryId": "sights",
+    "description": "Explore the old fishing village near the coast.",
+    "location": {
+      "latitude": 30.73487,
+      "longitude": 121.37148
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 6,
+      "subject": "Fishing houses, drying fish and wooden boat",
+      "reference": "https://touch.shio.gov.cn/jsp/whjljd_detail.jsp?id=201",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 25,
+    "name": {
+      "en": "Fangta Park",
+      "zh": "方塔园"
+    },
+    "districtId": "songjiang",
+    "categoryId": "sights",
+    "description": "Find the square pagoda among the trees.",
+    "location": {
+      "latitude": 31.00505,
+      "longitude": 121.2402
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 7,
+      "subject": "Nine-storey square pagoda",
+      "reference": "https://www.shanghai.gov.cn/sjwl/20260616/65d6dcf5e3df4c85a2fe5a67caf33ed1.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 26,
+    "name": {
+      "en": "Happy Valley",
+      "zh": "上海欢乐谷"
+    },
+    "districtId": "songjiang",
+    "categoryId": "sights",
+    "description": "Plan a theme park day near Sheshan.",
+    "location": {
+      "latitude": 31.09512,
+      "longitude": 121.21034
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 8,
+      "subject": "Gu Mu You Long wooden rollercoaster",
+      "reference": "https://www.songjiang.gov.cn/xwzx/001001/20250625/35a92bca-30b5-4629-aa4f-2573d04d6d2e.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 27,
+    "name": {
+      "en": "Kite Field",
+      "zh": "中国海湾风筝放飞场"
+    },
+    "districtId": "fengxian",
+    "categoryId": "nature",
+    "description": "Coastal kite-field landscape · Sources disagree on the current address and opening status. Confirm with the venue before travelling; the prototype coordinate has not been moved.",
+    "location": {
+      "latitude": 30.82049,
+      "longitude": 121.51747
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 9,
+      "subject": "Open kite field and lotus; location/status need recheck",
+      "reference": "https://www.jfdaily.com/sgh/detail?id=4014947",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 28,
+    "name": {
+      "en": "Mingzhu Lake",
+      "zh": "明珠湖湿地公园"
+    },
+    "districtId": "chongming",
+    "categoryId": "nature",
+    "description": "Spend a quiet afternoon by the water.",
+    "location": {
+      "latitude": 31.72748,
+      "longitude": 121.25348
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 10,
+      "subject": "Lake, boardwalk and wetland birds",
+      "reference": "https://www.shcm.gov.cn/xwzx/002003/20260615/6a23ba53-7dcb-4538-bbb8-3aeb83311fcc.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 29,
+    "name": {
+      "en": "Chongming Museum",
+      "zh": "崇明区博物馆"
+    },
+    "districtId": "chongming",
+    "categoryId": "sights",
+    "description": "Start an island history walk here.",
+    "location": {
+      "latitude": 31.62093,
+      "longitude": 121.39786
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 11,
+      "subject": "Chongming Confucian Temple hall",
+      "reference": "https://www.shanghai.gov.cn/chongming/index.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 30,
+    "name": {
+      "en": "Natural History Museum",
+      "zh": "上海自然博物馆"
+    },
+    "districtId": "jingan",
+    "categoryId": "sights",
+    "description": "Explore fossils and natural history on a rainy day.",
+    "location": {
+      "latitude": 31.2368,
+      "longitude": 121.4579
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 12,
+      "subject": "Green nautilus roof and cellular facade",
+      "reference": "https://www.snhm.org.cn/gywm/bwgjj.htm",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 31,
+    "name": {
+      "en": "China Art Museum",
+      "zh": "中华艺术宫"
+    },
+    "districtId": "pudong",
+    "categoryId": "sights",
+    "description": "Look for the red pavilion across the river.",
+    "location": {
+      "latitude": 31.18722,
+      "longitude": 121.49051
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 13,
+      "subject": "Red inverted dougong crown on four columns",
+      "reference": "https://whlyj.sh.gov.cn/wbzx/20230720/afddc08a4e8148dfae7ed255ff552c87.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 32,
+    "name": {
+      "en": "Wild Animal Park",
+      "zh": "上海野生动物园"
+    },
+    "districtId": "pudong",
+    "categoryId": "nature",
+    "description": "Allow a full morning for the park.",
+    "location": {
+      "latitude": 31.05329,
+      "longitude": 121.7229
+    },
+    "art": {
+      "sheet": "town",
+      "cell": 14,
+      "subject": "Safari bus, giraffe and zebra; representative real park experience",
+      "reference": "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/ac82911b43d14df989ef083d558475b9.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    }
+  },
+  {
+    "id": 33,
+    "name": {
+      "en": "Anfu Road",
+      "zh": "安福路"
+    },
+    "districtId": "xuhui",
+    "categoryId": "city-walk",
+    "description": "Stroll beneath plane trees for independent shops and cafes. This pin marks a representative street section, not a particular shop entrance.",
+    "location": {
+      "latitude": 31.2166493,
+      "longitude": 121.442273
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 0,
+      "subject": "Plane-tree cafe street with low brick shopfronts",
+      "reference": "https://www.shanghai.gov.cn/citywalk/20260625/3492b1b945c146fc96c4585d7b04f00d.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/438516308",
+      "crs": "WGS84",
+      "kind": "representative street section"
+    }
+  },
+  {
+    "id": 34,
+    "name": {
+      "en": "Wukang Mansion",
+      "zh": "武康大楼"
+    },
+    "districtId": "xuhui",
+    "categoryId": "city-walk",
+    "description": "Look for the ship-shaped redbrick corner and pale stone arcade. Enjoy the exterior from public pavements; the building is residential.",
+    "location": {
+      "latitude": 31.2062561,
+      "longitude": 121.4337292
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 1,
+      "subject": "Ship-prow redbrick Normandie apartment building and pale arcade",
+      "reference": "https://ghzyj.sh.gov.cn/tpxw/20240719/aa303a7f24974633b4783542f1831726.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/293434151",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified"
+    }
+  },
+  {
+    "id": 35,
+    "name": {
+      "en": "Xingfu Road",
+      "zh": "幸福路"
+    },
+    "districtId": "changning",
+    "categoryId": "city-walk",
+    "description": "Explore the quieter cafes and creative courtyards around Xingfu Road and 幸福里. This is a street-area marker, not a verified entrance.",
+    "location": {
+      "latitude": 31.208722,
+      "longitude": 121.4267564
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 2,
+      "subject": "Leafy creative-lane streetscape near Xingfuli",
+      "reference": "https://www.shcn.gov.cn/col7343/20260924/1318429.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/43763426",
+      "crs": "WGS84",
+      "kind": "representative street section"
+    }
+  },
+  {
+    "id": 36,
+    "name": {
+      "en": "Yuyuan Road",
+      "zh": "愚园路"
+    },
+    "districtId": "changning",
+    "categoryId": "city-walk",
+    "description": "Wander the historic lane neighbourhood and look for community shops and art spaces. Different from Yu Garden 豫园; this pin marks part of the street.",
+    "location": {
+      "latitude": 31.2205856,
+      "longitude": 121.4235901
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 3,
+      "subject": "Lane entrance, community-market frontage and plane trees",
+      "reference": "https://www.shanghai.gov.cn/nw15343/20260825/ce19851ac0b24bbab90353678ce086ad.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1322939166",
+      "crs": "WGS84",
+      "kind": "representative street section"
+    }
+  },
+  {
+    "id": 37,
+    "name": {
+      "en": "Columbia Circle",
+      "zh": "上生新所"
+    },
+    "districtId": "changning",
+    "categoryId": "city-walk",
+    "description": "Visit the restored Navy Club pool and historic architecture, then explore the bookshops and cafes at 1262 West Yan’an Road.",
+    "location": {
+      "latitude": 31.2101582,
+      "longitude": 121.4235063
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 4,
+      "subject": "Historic Navy Club colonnades and rectangular outdoor pool",
+      "reference": "https://english.shanghai.gov.cn/en-ExperienceChangning/20231220/1c7c47805b734dcea62e81ce73fb35aa.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/765939973",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified"
+    }
+  },
+  {
+    "id": 38,
+    "name": {
+      "en": "IFC Mall",
+      "zh": "国金中心商场"
+    },
+    "districtId": "pudong",
+    "categoryId": "shopping",
+    "description": "A luxury shopping stop beside the Lujiazui skyline at 8 Century Avenue. The mall podium sits beneath two silver office towers.",
+    "location": {
+      "latitude": 31.2382015,
+      "longitude": 121.4979511
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 5,
+      "subject": "Lujiazui IFC retail podium and faceted twin towers",
+      "reference": "https://english.shanghai.gov.cn/en-ShoppingCenters/20231217/7df1b13dfe5145d3b75fb0804dd1ef4c.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/526005642",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified"
+    }
+  },
+  {
+    "id": 39,
+    "name": {
+      "en": "iapm Mall",
+      "zh": "环贸iapm商场"
+    },
+    "districtId": "xuhui",
+    "categoryId": "shopping",
+    "description": "Explore fashion, dining and the shopping atrium at 999 Middle Huaihai Road, connected to South Shaanxi Road metro station.",
+    "location": {
+      "latitude": 31.217628,
+      "longitude": 121.4535209
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 6,
+      "subject": "Glass retail podium beneath Shanghai ICC towers",
+      "reference": "https://commons.wikimedia.org/wiki/File:Shanghai-iapm-mall.jpg",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/757482005",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified"
+    }
+  },
+  {
+    "id": 40,
+    "name": {
+      "en": "HKRI Taikoo Hui",
+      "zh": "兴业太古汇"
+    },
+    "districtId": "jingan",
+    "categoryId": "shopping",
+    "description": "Browse the mall and outdoor plazas around West Nanjing Road. This is HKRI Taikoo Hui, not Taikoo Li Qiantan.",
+    "location": {
+      "latitude": 31.2309816,
+      "longitude": 121.4585188
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 7,
+      "subject": "Angular mall podium, open piazza and asymmetric glass towers",
+      "reference": "https://www.swireproperties.com/en/portfolio/current-developments/hkri-taikoo-hui/hkri-taikoo-hui-mall/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1157366233",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified"
+    }
+  },
+  {
+    "id": 41,
+    "name": {
+      "en": "Plaza 66",
+      "zh": "恒隆广场"
+    },
+    "districtId": "jingan",
+    "categoryId": "shopping",
+    "description": "A landmark luxury mall on West Nanjing Road. Look for the tall, slender office tower above the retail podium.",
+    "location": {
+      "latitude": 31.2298098,
+      "longitude": 121.4488454
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 8,
+      "subject": "Vertically ribbed slender tower, roof cap and retail podium",
+      "reference": "https://www.hanglung.com/en-us/properties/mainland-properties/shanghai/plaza-66",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/10692949",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified"
+    }
+  },
+  {
+    "id": 42,
+    "name": {
+      "en": "Tian An 1000 Trees",
+      "zh": "天安千树"
+    },
+    "districtId": "putuo",
+    "categoryId": "shopping",
+    "description": "See the tree-topped concrete columns, browse the shops and walk beside Suzhou Creek. The planted terraces are the main architectural feature.",
+    "location": {
+      "latitude": 31.2508706,
+      "longitude": 121.4408887
+    },
+    "art": {
+      "sheet": "citylife",
+      "cell": 9,
+      "subject": "Heatherwick terraced concrete columns topped by tree planters",
+      "reference": "https://heatherwick.com/studio/news/launch-1000-trees-shanghai/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1078943456",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified"
+    }
+  },
+  {
+    "id": 43,
+    "name": {
+      "en": "Xuhui Riverside",
+      "zh": "徐汇滨江"
+    },
+    "districtId": "xuhui",
+    "categoryId": "city-walk",
+    "description": "Enjoy the West Bund promenade, riverside steps and open spaces. This representative pin is near the riverside skate park, not an entrance to the entire waterfront.",
+    "location": {
+      "latitude": 31.1866813,
+      "longitude": 121.461223
+    },
+    "art": {
+      "sheet": "waterfront",
+      "cell": 0,
+      "subject": "Riverside steps, skate bowls and plane trees",
+      "reference": "https://www.meet-in-shanghai.net/en/xuhui-district/xuhui-riverside-west-bund-733955/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/694647240",
+      "crs": "WGS84",
+      "kind": "representative area anchor; not a verified public entrance",
+      "anchor": "Shanghai Riverside Skate Park"
+    }
+  },
+  {
+    "id": 44,
+    "name": {
+      "en": "North Bund Riverside",
+      "zh": "北外滩滨江"
+    },
+    "districtId": "hongkou",
+    "categoryId": "city-walk",
+    "description": "Walk the landscaped waterfront for views across the Huangpu River. This representative pin is near the International Cruise Terminal, not a cruise boarding point.",
+    "location": {
+      "latitude": 31.2491104,
+      "longitude": 121.4943444
+    },
+    "art": {
+      "sheet": "waterfront",
+      "cell": 1,
+      "subject": "Landscaped promenade and reflective seed/drop sculpture",
+      "reference": "https://english.shanghai.gov.cn/en-CityTour/20261019/f8161698f64043c89934ead771853a5b.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/156750260",
+      "crs": "WGS84",
+      "kind": "representative area anchor; not a verified public entrance",
+      "anchor": "Shanghai Port International Cruise Terminal"
+    }
+  },
+  {
+    "id": 45,
+    "name": {
+      "en": "Yangpu Riverside",
+      "zh": "杨浦滨江"
+    },
+    "districtId": "yangpu",
+    "categoryId": "city-walk",
+    "description": "Explore industrial heritage along the public riverfront. This area pin is anchored near Yangshupu Waterworks; the illustration does not imply public access inside the plant.",
+    "location": {
+      "latitude": 31.2525563,
+      "longitude": 121.5221177
+    },
+    "art": {
+      "sheet": "waterfront",
+      "cell": 2,
+      "subject": "Historic redbrick Yangshupu Waterworks and riverside walkway",
+      "reference": "https://english.shanghai.gov.cn/en-CityTour/20250527/0ed4212054564179be6a914ba23c32b1.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/475445627",
+      "crs": "WGS84",
+      "kind": "representative area anchor; not a verified public entrance",
+      "anchor": "Yangshupu Waterworks"
+    }
+  },
+  {
+    "id": 46,
+    "name": {
+      "en": "Gate M West Bund Dream Center",
+      "zh": "西岸梦中心"
+    },
+    "districtId": "xuhui",
+    "categoryId": "city-walk",
+    "description": "Explore the former cement-factory complex, orange stairs and riverside terraces. Shops, art spaces and the promenade share this large waterfront site.",
+    "location": {
+      "latitude": 31.1623426,
+      "longitude": 121.4615928
+    },
+    "art": {
+      "sheet": "waterfront",
+      "cell": 3,
+      "subject": "Converted cement factory hall, exposed trusses and orange staircase",
+      "reference": "https://english.shanghai.gov.cn/en-ShoppingCenters/20241025/7c1d74e65c20417f870ab55ceccd5ae7.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1527489554",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "West Bund Dream Center"
+    }
+  },
+  {
+    "id": 47,
+    "name": {
+      "en": "Long Museum West Bund",
+      "zh": "龙美术馆西岸馆"
+    },
+    "districtId": "xuhui",
+    "categoryId": "sights",
+    "description": "Look for the exposed-concrete umbrella vaults and preserved coal-hopper structure at 3398 Longteng Avenue. Check current exhibitions and admission before visiting.",
+    "location": {
+      "latitude": 31.1859164,
+      "longitude": 121.4601929
+    },
+    "art": {
+      "sheet": "waterfront",
+      "cell": 4,
+      "subject": "Concrete cantilever/umbrella vaults and preserved coal hopper",
+      "reference": "https://www.westbund.com/cn/index/Visitors_guide/Location/Long-Museum-West-Bund.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/node/3126004579",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "Long Museum West Bund"
+    }
+  },
+  {
+    "id": 48,
+    "name": {
+      "en": "TANK Shanghai",
+      "zh": "油罐艺术中心"
+    },
+    "districtId": "xuhui",
+    "categoryId": "sights",
+    "description": "Explore the art park built around five former aviation-fuel tanks at 2380 Longteng Avenue. Exhibition access can differ from access to the surrounding landscape.",
+    "location": {
+      "latitude": 31.1672049,
+      "longitude": 121.458705
+    },
+    "art": {
+      "sheet": "waterfront",
+      "cell": 5,
+      "subject": "Five white former fuel tanks linked by planted mounds",
+      "reference": "https://www.archdaily.com/935196/tank-shanghai-open-architecture",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/725029869",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "TANK Shanghai"
+    }
+  },
+  {
+    "id": 49,
+    "name": {
+      "en": "Xintiandi",
+      "zh": "新天地"
+    },
+    "districtId": "huangpu",
+    "categoryId": "city-walk",
+    "description": "Walk the restored shikumen lanes, stone gateways and cafe courtyards. The pin marks the South Lane complex; individual shops have their own hours.",
+    "location": {
+      "latitude": 31.2219311,
+      "longitude": 121.4704371
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 0,
+      "subject": "Dark-brick shikumen lanes, pale stone portal and red-brick gables",
+      "reference": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261029/c7111612c8b742a8bd6d7baffae3e7b3.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/40325255",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "Xintiandi"
+    }
+  },
+  {
+    "id": 50,
+    "name": {
+      "en": "Sinan Mansions",
+      "zh": "思南公馆"
+    },
+    "districtId": "huangpu",
+    "categoryId": "city-walk",
+    "description": "Explore red-brick garden villas, arched verandas and shaded courtyards. Respect residential boundaries; exhibitions and indoor venues may have separate access rules.",
+    "location": {
+      "latitude": 31.2160617,
+      "longitude": 121.4644311
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 1,
+      "subject": "Red-brick garden villa with double arched colonnades and ivy",
+      "reference": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261029/c7111612c8b742a8bd6d7baffae3e7b3.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/494309300",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "Sinan Mansions"
+    }
+  },
+  {
+    "id": 51,
+    "name": {
+      "en": "Zhangyuan",
+      "zh": "张园"
+    },
+    "districtId": "jingan",
+    "categoryId": "city-walk",
+    "description": "Discover carved shikumen doorways and restored lanes around 258 North Maoming Road. Approximate pin uses the adjacent OSM North Maoming Road section, not a verified entrance; check the venue address before navigating.",
+    "location": {
+      "latitude": 31.2272801,
+      "longitude": 121.455896
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 2,
+      "subject": "Ornate carved stone shikumen portal, grey-brick lanes and black pitched roofs",
+      "reference": "https://english.shanghai.gov.cn/en-CityTour/20251217/76a0a060c63f4fe69e592e2aff8382d0.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1067928306",
+      "crs": "WGS84",
+      "kind": "Approximate nearby OSM street-section anchor; venue entrance unresolved",
+      "anchor": "North Maoming Road near Zhangyuan"
+    }
+  },
+  {
+    "id": 52,
+    "name": {
+      "en": "M50 Creative Park",
+      "zh": "M50创意园"
+    },
+    "districtId": "putuo",
+    "categoryId": "city-walk",
+    "description": "Explore galleries and studios in former textile-mill buildings at 50 Moganshan Road. Graffiti and industrial details make an atmospheric walk; gallery schedules vary.",
+    "location": {
+      "latitude": 31.249872,
+      "longitude": 121.4446618
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 3,
+      "subject": "Red-brick textile factory, sawtooth roof, industrial windows and graffiti wall",
+      "reference": "https://english.shanghai.gov.cn/en-DiveintoShanghai/20261211/396d41f146014753bcdfe121ea128f12.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/477237906",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "M50 Creative Park"
+    }
+  },
+  {
+    "id": 53,
+    "name": {
+      "en": "Rockbund",
+      "zh": "洛克外滩源"
+    },
+    "districtId": "huangpu",
+    "categoryId": "city-walk",
+    "description": "Walk the historic buildings and pedestrian lanes around Yuanmingyuan Road. The museum-inspired illustration represents the district; museum admission and exhibitions are separate.",
+    "location": {
+      "latitude": 31.2443753,
+      "longitude": 121.4832572
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 4,
+      "subject": "Buff-stone Art Deco museum facade with vertically ribbed centre and stepped roofline",
+      "reference": "https://english.shanghai.gov.cn/en-PlanANightOut/20231217/2215770d32a145e09b6e31fb3c7fdeef.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1156202214",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "Rockbund"
+    }
+  },
+  {
+    "id": 54,
+    "name": {
+      "en": "Wuyi MIX320",
+      "zh": "武夷MIX320"
+    },
+    "districtId": "changning",
+    "categoryId": "city-walk",
+    "description": "An open neighbourhood renewal project combining a market, terraces and cafes at 304 Wuyi Road / Lane 320. Approximate pin uses the nearby OSM Wuyi Road section, not a verified entrance; use the address for navigation.",
+    "location": {
+      "latitude": 31.2155308,
+      "longitude": 121.4235601
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 5,
+      "subject": "Pale-grey market, dark metal terraces and bridge beside preserved garden house",
+      "reference": "https://www.shcn.gov.cn/col6991/20211025/888380.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1005301534",
+      "crs": "WGS84",
+      "kind": "Approximate nearby OSM street-section anchor; venue entrance unresolved",
+      "anchor": "Wuyi Road representative section near MIX320"
+    }
+  },
+  {
+    "id": 55,
+    "name": {
+      "en": "Suhewan Mixc World",
+      "zh": "苏河湾万象天地"
+    },
+    "districtId": "jingan",
+    "categoryId": "shopping",
+    "description": "Combine shopping with preserved shikumen lanes and the historic Tianhou Temple landscape beside Suzhou Creek. Event displays and individual store access change.",
+    "location": {
+      "latitude": 31.2443695,
+      "longitude": 121.4738737
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 6,
+      "subject": "Tianhou temple gateway, Shenyu Lane brick houses and modern sunken retail terraces",
+      "reference": "https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20260214/3784b04ac19d4f46aaee26a5026bb81f.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1157391759",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "Suhewan Mixc World"
+    }
+  },
+  {
+    "id": 56,
+    "name": {
+      "en": "The Louis",
+      "zh": "路易号"
+    },
+    "districtId": "jingan",
+    "categoryId": "shopping",
+    "description": "Look for the silver ship-shaped Louis Vuitton destination at HKRI Taikoo Hui, 789 West Nanjing Road. Pin uses the parent mall centre, not the installation entrance; check current booking and access rules.",
+    "location": {
+      "latitude": 31.2309816,
+      "longitude": 121.4585188
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 7,
+      "subject": "Silver cruise-ship-shaped building on land with stacked travel-trunk upper decks",
+      "reference": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250827/8ee9c7867e3749c9ac2b8e16b82af6b0.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1157366233",
+      "crs": "WGS84",
+      "kind": "Parent mall OSM centre; installation entrance not verified",
+      "anchor": "HKRI Taikoo Hui mall"
+    }
+  },
+  {
+    "id": 57,
+    "name": {
+      "en": "HAUS NOWHERE Shanghai",
+      "zh": "HAUS NOWHERE上海"
+    },
+    "districtId": "huangpu",
+    "categoryId": "shopping",
+    "description": "Explore the multi-brand fashion and art space on Middle Huaihai Road. Installations rotate, so this icon depicts the Shanghai street facade rather than a temporary display.",
+    "location": {
+      "latitude": 31.2200923,
+      "longitude": 121.4575034
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 8,
+      "subject": "Pale historic Huaihai Road facade with oversized dark rectangular retail glazing",
+      "reference": "https://www.meet-in-shanghai.net/cn/news/just-130-meters--shanghais-hipsters-may-have-been-here-recently-809151/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/node/14301435101",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "HAUS NOWHERE Shanghai"
+    }
+  },
+  {
+    "id": 58,
+    "name": {
+      "en": "Fotografiska Shanghai",
+      "zh": "Fotografiska影像艺术中心"
+    },
+    "districtId": "jingan",
+    "categoryId": "sights",
+    "description": "Discover photography in a restored riverside warehouse at 127 Guangfu Road. Exhibitions usually require tickets; check the official venue for the current programme and opening hours.",
+    "location": {
+      "latitude": 31.2416651,
+      "longitude": 121.4652754
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 9,
+      "subject": "Red-brick riverside warehouse with tall arched windows and waterside terrace",
+      "reference": "https://shanghai.fotografiska.com/en/visit",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/1209450920",
+      "crs": "WGS84",
+      "kind": "OSM feature centre; entrance not field-verified",
+      "anchor": "Fotografiska Shanghai"
+    }
+  },
+  {
+    "id": 59,
+    "name": {
+      "en": "Yongkang Road",
+      "zh": "永康路"
+    },
+    "districtId": "xuhui",
+    "categoryId": "city-walk",
+    "description": "Stroll the cafe-lined neighbourhood between Xiangyang Road and Jiashan Road. The pin is a representative street section; keep voices low around homes and leave pavements clear.",
+    "location": {
+      "latitude": 31.2119511,
+      "longitude": 121.4513609
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 10,
+      "subject": "Pastel low-rise lane, green shutters, cafe awnings and fruit stand under plane trees",
+      "reference": "https://www.meet-in-shanghai.net/en/news/explore-the-charm-of-a-neighborhood-built-on-rituals-community-and-quiet-moments-826613/",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/760475718",
+      "crs": "WGS84",
+      "kind": "OSM representative street-section anchor; not a specific storefront",
+      "anchor": "Yongkang Road"
+    }
+  },
+  {
+    "id": 60,
+    "name": {
+      "en": "Tianai Road",
+      "zh": "甜爱路"
+    },
+    "districtId": "hongkou",
+    "categoryId": "city-walk",
+    "description": "Follow the romantic lane and poetry walls near Shanyin Road. The pin represents the street, not an exact postbox or seasonal installation; respect nearby residents.",
+    "location": {
+      "latitude": 31.2683281,
+      "longitude": 121.4791757
+    },
+    "art": {
+      "sheet": "discover",
+      "cell": 11,
+      "subject": "Narrow brick-walled lane, love-letter postbox, old street lamp and plane trees",
+      "reference": "https://english.shanghai.gov.cn/en-CityTour/20261019/f8161698f64043c89934ead771853a5b.html",
+      "review": "source-informed illustration; detailed likeness review pending"
+    },
+    "coordinateSource": {
+      "url": "https://www.openstreetmap.org/way/24474664",
+      "crs": "WGS84",
+      "kind": "OSM representative street-section anchor; not a specific storefront",
+      "anchor": "Tianai Road"
+    }
+  }
+]

@@ -17,3 +17,7 @@ dist/
 *.log
 __pycache__/
 .venv/
+
+# Runtime geography and backend transport are generated from readable source
+public/data/geography/
+data/exports/

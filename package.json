@@ -1,12 +1,16 @@
 {
   "name": "aladoudou-atlas",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "AlaDouDou \u2014 an illustrated Shanghai travel guide",
   "scripts": {
-    "test": "tsc --noEmit",
-    "dev": "vite",
-    "build": "vite build"
+    "test": "tsc --noEmit && node --test tests/unit/*.test.mjs",
+    "dev": "npm run data:build && vite",
+    "build": "npm run data:build && vite build && node scripts/build-pwa.mjs",
+    "data:build": "node scripts/build-geography.mjs",
+    "data:check": "node scripts/build-geography.mjs --check",
+    "data:export": "node scripts/export-backend.mjs",
+    "preview": "vite preview",
+    "icons:build": "node scripts/build-icons.mjs"
   },
   "keywords": [],
   "author": "",
